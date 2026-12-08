@@ -5,7 +5,6 @@ Desenvolvedor **Full Stack** (React · Next.js · Node.js · NestJS · TypeScrip
 - 🤖 Cuido de todo o back-end de IA de uma plataforma de e-commerce em produção com **+3.600 usuários**: integração com LLMs, montagem de contexto, controle de custo por requisição, telemetria e alertas de orçamento.
 - 📈 Desenvolvi módulos de um CRM interno usado por ~50 pessoas: área do cliente, gestão de leads e automações.
 - 🎓 Cursando Engenharia de Software na Estácio.
-- 📍 Franca, SP · aberto a vagas **remotas e híbridas**.
 
 ---
 
